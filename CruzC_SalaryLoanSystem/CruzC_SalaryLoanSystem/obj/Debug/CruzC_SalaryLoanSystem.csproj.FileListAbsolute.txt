@@ -1,0 +1,44 @@
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.exe.config
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.exe
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.pdb
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.AssemblyReference.cache
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Form1.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Login.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Properties.Resources.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Registration.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.UserAccountForm.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.GenerateResource.cache
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.CoreCompileInputs.cache
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.exe
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.pdb
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\MasterDatabase.mdf
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\MasterDatabase_log.ldf
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\DataHelper.dll
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\DataHelper.pdb
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_Sa.23AAFE50.Up2Date
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.ApplyLoan.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.LoanStatus.resources
+D:\BIT32\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.MyAccount.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\MasterDatabase.mdf
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\MasterDatabase_log.ldf
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.exe.config
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.exe
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\CruzC_SalaryLoanSystem.pdb
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\DataHelper.dll
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\bin\Debug\DataHelper.pdb
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.AssemblyReference.cache
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.ApplyLoan.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Form1.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.LoanDetails.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.LoanStatus.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Login.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.MyAccount.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Properties.Resources.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.Registration.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.UserAccountForm.resources
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.GenerateResource.cache
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.csproj.CoreCompileInputs.cache
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_Sa.23AAFE50.Up2Date
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.exe
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.pdb
+C:\Charles\Code\3rd Year\CruzC_SalaryLoanSystem\CruzC_SalaryLoanSystem\obj\Debug\CruzC_SalaryLoanSystem.AdminPage.resources
